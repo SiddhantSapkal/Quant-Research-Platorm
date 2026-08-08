@@ -1,0 +1,10 @@
+__pycache__/
+*.pyc
+.venv/
+venv/
+.env
+.streamlit/
+data/cache/
+*.log
+.DS_Store
+reports/*.pdf

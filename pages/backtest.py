@@ -11,7 +11,9 @@ from src.signals import top_n_momentum_signal, zscore_mean_reversion_signal, ma_
 from src.backtest.portfolio import equal_weight_positions, signal_weighted_positions, resample_rebalance
 from src.backtest.engine import run_backtest
 from src.backtest.metrics import compute_all_metrics
+from src.ui import inject_theme
 
+inject_theme()
 st.title("Backtest")
 
 if "strategy_config" not in st.session_state:

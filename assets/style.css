@@ -1,0 +1,125 @@
+@import url('https://fonts.googleapis.com/css2?family=Sora:wght@500;600;700;800&family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@400;500;600;700&display=swap');
+
+html, body, [class*="css"] {
+    font-family: 'Inter', sans-serif;
+}
+
+.stApp {
+    background-color: #EDEAFA;
+}
+
+h1 {
+    font-family: 'Sora', sans-serif;
+    font-weight: 800;
+    font-size: 2.2rem;
+    letter-spacing: -0.01em;
+    color: #201D3A !important;
+    padding-bottom: 12px;
+    position: relative;
+}
+
+h1::after {
+    content: "";
+    display: block;
+    width: 100%;
+    max-width: 340px;
+    height: 5px;
+    margin-top: 10px;
+    border-radius: 3px;
+    background: linear-gradient(90deg, #00D9FF 0%, #C77DFF 35%, #FF4D6D 70%, #A6FF00 100%);
+    box-shadow: 0 0 16px rgba(0, 217, 255, 0.35);
+}
+
+h2, h3 {
+    font-family: 'Sora', sans-serif;
+    font-weight: 700;
+    color: #201D3A !important;
+}
+
+[data-testid="stSidebar"] {
+    background-color: #F7F5FF;
+    border-right: 1px solid #D9D3F0;
+}
+
+[data-testid="stSidebar"] * {
+    font-family: 'Inter', sans-serif;
+}
+
+[data-testid="stMetric"] {
+    background-color: #FFFFFF;
+    border: 1px solid #D9D3F0;
+    border-left: 4px solid #00D9FF;
+    border-radius: 8px;
+    padding: 14px 16px;
+}
+
+[data-testid="stMetricLabel"] {
+    font-family: 'Inter', sans-serif;
+    font-size: 0.75rem;
+    color: #9295C4 !important;
+    text-transform: uppercase;
+    letter-spacing: 0.05em;
+}
+
+[data-testid="stMetricValue"] {
+    font-family: 'JetBrains Mono', monospace;
+    font-weight: 700;
+    color: #201D3A !important;
+}
+[data-testid="stMetricDelta"] {
+    font-family: 'JetBrains Mono', monospace;
+}
+
+[data-testid="stDataFrame"] {
+    font-family: 'JetBrains Mono', monospace;
+    border: 1px solid #D9D3F0;
+    border-radius: 8px;
+}
+
+.stButton > button {
+    background: linear-gradient(135deg, #00D9FF, #C77DFF);
+    color: #FFFFFF;
+    border: none;
+    border-radius: 8px;
+    font-family: 'Inter', sans-serif;
+    font-weight: 700;
+    transition: all 0.15s ease;
+}
+
+.stButton > button:hover {
+    box-shadow: 0 4px 16px rgba(199, 125, 255, 0.4);
+    transform: translateY(-1px);
+}
+
+[data-testid="stAlert"] {
+    background-color: #FFFFFF;
+    border: 1px solid #D9D3F0;
+    border-left: 4px solid #FFB800;
+    border-radius: 8px;
+    font-family: 'Inter', sans-serif;
+}
+
+hr {
+    border-color: #D9D3F0 !important;
+}
+
+.stCaption, [data-testid="stCaptionContainer"] {
+    font-family: 'Inter', sans-serif;
+    color: #6E6A90 !important;
+}
+
+code, .stCodeBlock {
+    font-family: 'JetBrains Mono', monospace !important;
+    background-color: #F7F5FF !important;
+    border: 1px solid #D9D3F0 !important;
+    color: #7C4DFF !important;
+}
+
+.stTabs [data-baseweb="tab"] {
+    font-family: 'Sora', sans-serif;
+    font-weight: 600;
+}
+
+.stSlider [data-baseweb="slider"] {
+    color: #00D9FF;
+}

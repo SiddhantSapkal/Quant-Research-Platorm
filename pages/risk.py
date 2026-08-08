@@ -10,7 +10,9 @@ from src.risk import (
     historical_var, historical_cvar, downside_deviation, beta, alpha,
     tracking_error, correlation_with_benchmark, rolling_beta, rolling_sharpe,
 )
+from src.ui import inject_theme
 
+inject_theme()
 st.title("Risk & Benchmark Comparison")
 
 if "backtest_result" not in st.session_state:

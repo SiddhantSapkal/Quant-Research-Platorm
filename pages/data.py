@@ -9,7 +9,9 @@ import pandas as pd
 from src.data_loader import fetch_adjusted_close
 from src.data_validation import validate_price_data
 from src.returns import simple_returns, annualized_return, annualized_volatility
+from src.ui import inject_theme
 
+inject_theme()
 st.title("Market Data")
 
 tickers_input = st.text_input("Enter tickers (comma-separated)", "AAPL, MSFT, NVDA, GOOGL, AMZN")

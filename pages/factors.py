@@ -5,7 +5,9 @@ import streamlit as st
 import plotly.graph_objects as go
 
 from src.factors.factor_engine import AVAILABLE_FACTORS, compute_factor
+from src.ui import inject_theme
 
+inject_theme()
 st.title("Factor Engine")
 
 if "prices" not in st.session_state:

@@ -7,7 +7,9 @@ import plotly.graph_objects as go
 
 from src.returns import simple_returns
 from src.optimization import expected_returns_and_cov, equal_weight, min_volatility, max_sharpe, risk_aware_optimization
+from src.ui import inject_theme
 
+inject_theme()
 st.title("Portfolio Optimization")
 
 if "prices" not in st.session_state:

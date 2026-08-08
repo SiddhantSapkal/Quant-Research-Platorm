@@ -4,7 +4,9 @@ sys.path.append(os.path.abspath(os.path.join(os.path.dirname(__file__), "..")))
 import streamlit as st
 
 from src.strategy import StrategyConfig
+from src.ui import inject_theme
 
+inject_theme()
 st.title("Strategy Builder")
 
 if "tickers" not in st.session_state:
